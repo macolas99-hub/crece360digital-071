@@ -1,0 +1,119 @@
+¡Perfecto, WILLYS! Aquí tienes el código HTML actualizado con tu número de WhatsApp correcto: **50235928444**. Ya está listo para que lo uses en tu página web para vender tu curso de bajo eléctrico:
+
+---
+
+## 🌐 Página Web con WhatsApp Integrado
+
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Curso de Bajo Eléctrico | Aprende desde Casa</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      background: #0f0f0f;
+      color: #fff;
+    }
+    header {
+      background: #1a1a1a;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      color: #00ffcc;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #1a1a1a, #333);
+    }
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2em;
+      margin-bottom: 30px;
+    }
+    .btn-whatsapp {
+      background: #25d366;
+      color: white;
+      padding: 15px 25px;
+      font-size: 1.2em;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .btn-whatsapp:hover {
+      background: #1ebe5d;
+    }
+    .section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    .product {
+      background: #1f1f1f;
+      padding: 20px;
+      border-radius: 10px;
+      margin-bottom: 20px;
+    }
+    footer {
+      background: #111;
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9em;
+      color: #aaa;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🎸 Curso de Bajo Eléctrico</h1>
+  </header>
+
+  <section class="hero">
+    <h2>Aprende desde cero y domina el ritmo</h2>
+    <p>Curso digital completo + clase gratuita por WhatsApp</p>
+    <a class="btn-whatsapp" href="https://wa.me/50235928444?text=Hola%2C%20quiero%20mi%20clase%20gratis%20de%20bajo%20eléctrico">¡Quiero mi clase gratis!</a>
+  </section>
+
+  <section class="section">
+    <h2>🎧 ¿Qué incluye el curso?</h2>
+    <div class="product">
+      <h3>✅ Módulo 1: Fundamentos del Bajo</h3>
+      <p>Postura, afinación, técnica básica y ejercicios para principiantes.</p>
+    </div>
+    <div class="product">
+      <h3>✅ Módulo 2: Ritmo y Groove</h3>
+      <p>Aprende a tocar con metrónomo, líneas de bajo y patrones rítmicos.</p>
+    </div>
+    <div class="product">
+      <h3>✅ Módulo 3: Estilos Musicales</h3>
+      <p>Rock, funk, reggae, pop y más. Aprende a tocar tus canciones favoritas.</p>
+    </div>
+    <div class="product">
+      <h3>🎁 BONUS: Clase gratuita + Guía PDF</h3>
+      <p>Accede a una clase de muestra y descarga una guía exclusiva por WhatsApp.</p>
+    </div>
+    <a class="btn-whatsapp" href="https://wa.me/50235928444?text=Hola%2C%20quiero%20mi%20clase%20gratis%20de%20bajo%20eléctrico">¡Solicitar ahora por WhatsApp!</a>
+  </section>
+
+  <footer>
+    © 2025 Curso de Bajo Eléctrico | Todos los derechos reservados
+  </footer>
+
+</body>
+</html>
+```
+
+---
+
+¿Quieres que te ayude a crear el archivo PDF del regalo, el logo del curso o los mensajes automáticos para el bot de WhatsApp? También puedo ayudarte a subir esta página a un hosting gratuito. ¿Qué te gustaría hacer ahora?
